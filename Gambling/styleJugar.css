@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FONDO */
+body {
+    font-family: 'Cinzel', serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #ffd700;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.9)),
+    url("./ChatGPT Image 17 feb 2026, 08_41_11.png") center/cover no-repeat;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.casino-container {
+    width: 1000px;
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(20,10,0,0.9);
+    border: 2px solid gold;
+    box-shadow: 0 0 25px rgba(255,215,0,0.3);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* TITULOS */
+h1 {
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px gold;
+}
+
+/* BOTONES GENERALES */
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    font-weight: bold;
+    background: linear-gradient(45deg,#8b0000,#ffae00);
+    color: white;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* FICHAS */
+.fichas {
+    display: flex;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.ficha {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 2px solid gold;
+    background: radial-gradient(circle,#ff0000,#5a0000);
+}
+
+.ficha.selected {
+    background: green;
+}
+
+/* TABLERO */
+.tablon {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin: 20px 0;
+}
+
+/* ZERO */
+.zero {
+    width: 50px;
+    height: 150px;
+    background: green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* NUMEROS */
+.numeros {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.fila {
+    display: flex;
+    gap: 5px;
+}
+
+.fila button {
+    width: 40px;
+    height: 40px;
+}
+
+/* COLORES RULETA */
+.fila button:nth-child(odd) {
+    background: #8b0000;
+}
+
+.fila button:nth-child(even) {
+    background: black;
+}
+
+/* BOTON VOLVER */
+.btn-volver {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 25px;
+    text-decoration: none;
+    border: 2px solid gold;
+    border-radius: 10px;
+    color: gold;
+    transition: 0.2s;
+}
+
+.btn-volver:hover {
+    transform: scale(1.05);
+}
+
+.ficha.pillao{
+    border: #12f14a;
+}
+
+.numero.selected{
+    color:#12f14a
+}
+.zero.selected{
+   color:#12f14a
+}
+.popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.popup.hidden {
+    display: none;
+}
+
+.popup-content {
+    background: black;
+    border: 2px solid gold;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    color: gold;
+    box-shadow: 0 0 20px gold;
+}
+
+.popup-content button {
+    margin-top: 15px;
+}
+
